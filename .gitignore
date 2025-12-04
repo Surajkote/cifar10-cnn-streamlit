@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Mac OS junk
+.DS_Store
+
+# Logs
+*.log
+
+# Data / cache (if any)
+data/
+.cache/
+
+# PyTorch save files (optional: keep or ignore)
+# *.pth
